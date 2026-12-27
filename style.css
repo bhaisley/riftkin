@@ -146,3 +146,18 @@ body[data-active=true] aside button{background:#070422be;padding:.36rem}
 .panel:has(.option:nth-child(8)) h2{font-size:2.7rem;margin:.12rem 0 .5rem}
 .panel:has(.option:nth-child(8)) .option{padding:.37rem 1rem;min-height:2.35rem}
 .panel:has(.option:nth-child(8)) em{font-size:.98em;min-width:5rem;text-align:center}
+
+.catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.catalog article{padding:1rem 1.2rem .4rem;background:radial-gradient(ellipse at center 21%,#167599aa,transparent 53%),#090827;border:1px solid #61cfe877;border-bottom:3px solid var(--cyan)}
+.catalog article+article{background:radial-gradient(ellipse at center 21%,#8d2f60aa,transparent 53%),#150822;border-color:#ffc75c77;border-bottom-color:var(--gold)}
+.catalog article+article small{color:var(--gold)}
+.catalog h3{font-size:1.8rem}
+.catalog article div{background:url(assets/fieldnotes.png) no-repeat;background-size:700% 200%;margin:0 auto .3rem;width:min(19vh,11rem);aspect-ratio:1;filter:drop-shadow(0 .45rem .15rem #030522bf)}
+.panel:has(table):has(.option:nth-child(4)) .options{display:grid;grid-template-columns:1fr 1fr}
+.panel:has(table):has(.option:nth-child(4)) .option{justify-content:center;font-size:1.35rem}
+
+.panel:has(table):has(.option:nth-child(4)){padding:1rem 2rem 1.1rem}
+.panel:has(table):has(.option:nth-child(4)) h2{font-size:2.7rem;margin:.2rem 0 .55rem}
+.panel:has(table):has(.option:nth-child(4)) :is(td,th){padding:.17rem .65rem}
+.panel:has(table):has(.option:nth-child(4)) .options{gap:.48rem;margin-top:.62rem}
+.panel:has(table):has(.option:nth-child(4)) p{margin:.44rem 0}

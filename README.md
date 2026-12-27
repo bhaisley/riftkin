@@ -1,4 +1,4 @@
-# RIFTKIN 2.1 · The Corgi Chase
+# RIFTKIN 2.2.1 · The Corgi Chase
 
 **[Play in your browser](https://bhaisley.github.io/riftkin/)** · [Download for offline play](https://github.com/bhaisley/riftkin/archive/refs/heads/main.zip)
 
@@ -23,6 +23,14 @@ Choose **Solo run** to switch between siblings or **Local co-op** to share one s
 For solo mouse play, left-click to move, right-click to punch, Q to kick, Space to dodge, E to aim a power, R to use a special, and Shift to switch siblings. Connect controllers and press a button on each before assigning them in setup.
 
 **Esc** pauses. **G** opens the map. **Enter** advances story panels and **Tab** skips the comic or training. **F** toggles fullscreen and **M** mutes audio. Settings has separate music, effects, ambience and voice levels.
+
+## New in 2.2.1
+
+Fog of war lifts from the map as you travel. Follow the snowflake in Cedarfall to **Snowbell Shrine**, where skating sprites leave trails of ice. The Field guide includes an enemy atlas and a combo dojo.
+
+- **Gale Step** (punch, kick, punch) dashes through a line of enemies.
+- **Tidebreak** (kick, kick, punch) deflects shots, breaks shields and clears hazards such as ice or burning coals.
+- **Rail Driver** unlocks with Preston’s mech. While suited up, punch, punch, kick, then fire the laser to launch three piercing beams.
 
 ## The chase
 

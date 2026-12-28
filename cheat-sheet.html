@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIFTKIN 2.3 · Cheat sheet</title>
+<meta name="description" content="Choose your controls for RIFTKIN 2.3. Learn Thunderbreak, ride Yuki’s unicorn, pilot Preston’s mech and find permanent artifacts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffcd36' d='M13 0H29L18 12H26L2 32L11 17H3Z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Title;src:url(assets/title.woff2);font-display:swap}
+@font-face{font-family:Type;src:url(assets/type.woff2);font-display:swap}
+:root{color-scheme:dark;--gold:#ffda40;--aqua:#63fbf2;--paper:#fffaee;--line:#524782;--base:#0d0b25;--panel:#1a163d}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.52 system-ui,sans-serif;background:var(--base);color:#dedcf7}
+main,nav,.mast>div,footer,.switch>div{width:min(65rem,92%);margin-inline:auto}
+h1,h2,h3,summary,.play,nav,button,.tag{font:normal 1.25rem/1.12 Type,Impact,sans-serif;text-transform:uppercase;letter-spacing:.035em;color:var(--paper);margin:0}
+h1,h2,.play{font-family:Title,Impact,sans-serif}
+a{color:var(--aqua);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid white;outline-offset:3px}
+.mast{background:linear-gradient(90deg,#0a0821 7%,#0a0821d1 28%,transparent 64%),linear-gradient(to right,#0a0821,transparent 25%) right center / 32rem 100% no-repeat,url(assets/cover.jpg) right 36% / auto 113% no-repeat,#0a0821;border-bottom:3px solid var(--gold)}
+.mast>div{padding:2rem 0 2.1rem}
+.tag{background:var(--aqua);display:inline-block;color:#100d29;letter-spacing:.11em;font-size:1rem;padding:.21em .7em;transform:skew(-9deg)}
+h1{font-size:clamp(3.25rem,7.5vw,5.8rem);margin:.22em 0 .31em;color:var(--paper);line-height:1;text-shadow:0 .045em #d13567,0 .08em #39133d,2px 2px 14px #05041e}
+.play{display:inline-block;transform:skew(-6deg);color:#0e0b26;background:var(--gold);box-shadow:0 4px #f97b28;padding:.32em .77em;font-size:1.3rem}
+nav{margin-inline:auto;display:flex;gap:.45rem 1.55rem;flex-wrap:wrap;padding:1rem 0;font-size:1.13rem}
+.switch{position:sticky;top:0;z-index:2;background:#171333;border-block:1px solid var(--line);box-shadow:0 6px 18px #03021955}
+.switch>div{display:flex;align-items:center;gap:.45rem;padding:.55rem 0}
+.switch b{color:var(--paper);font:1.13rem Type,Arial,sans-serif;margin-right:.4rem;text-transform:uppercase;letter-spacing:.08em}
+button{cursor:pointer;border:1px solid #695d9b;background:#29234d;min-height:2.55rem;padding:.26em .85em;font-size:1.07rem;border-radius:.35rem}
+button:hover{border-color:var(--gold)}
+button[aria-pressed=true]{border-color:var(--gold);background:var(--gold);color:#0b0823}
+h2{color:var(--gold);font-size:clamp(2rem,4vw,2.65rem);margin:1.15em 0 .4em;display:flex;align-items:center;gap:.48em}
+h2:after{content:"";flex:1;height:.3em;background:repeating-linear-gradient(-60deg,#493a7d 0 5px,transparent 5px 9px)}
+#controls,h2{scroll-margin-top:4.7rem}
+#controls h2{margin-top:.7em}
+strong,b{color:var(--paper)}
+p{margin:.7rem 0;max-width:87ch}
+.pad,.moves,.loot{display:grid;gap:.75rem;margin:.9rem 0}
+.pad{grid-template-columns:repeat(4,1fr);gap:.5rem}
+.pad>div{display:flex;align-items:center;justify-content:space-between;background:var(--panel);padding:.55rem .8rem;gap:.25rem;flex-wrap:wrap;font:1.2rem Type,sans-serif;border-bottom:2px solid var(--line)}
+kbd{border:1px solid #a699d5;border-bottom-width:3px;border-radius:.32rem;padding:.18em .43em;background:#302850;color:white;font:1.14rem/1.12 Type,monospace;display:inline-block;text-align:center;min-width:1.7em}
+.keys{display:inline-flex;align-items:center;gap:.27em;flex-wrap:wrap}
+.keys i{color:var(--aqua);font-style:normal}
+details{margin:.85rem 0}
+summary{cursor:pointer;color:var(--aqua);font-size:1.08rem;padding:.5rem 0}
+.moves{grid-template-columns:repeat(2,minmax(0,1fr))}
+article{padding:1rem 1.1rem;background:var(--panel);border:1px solid #443a72;border-radius:.4rem;break-inside:avoid}
+article p{font-size:.97rem;margin:.48rem 0 0}
+h3{font-size:1.35rem;line-height:1.15;color:var(--aqua)}
+.moves .keys{margin-top:.64rem}
+.heroMove{background:linear-gradient(105deg,#342467,#25194e);border-left:5px solid #fa6dc7;display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:.9rem 0;padding:.9rem 1.2rem}
+.heroMove strong{color:#ffdc69}
+.heroMove>div{margin-right:auto}
+.unlock{border-left:4px solid var(--gold);padding-left:1rem}
+.loot{grid-template-columns:repeat(3,1fr)}
+.loot article{display:flex;gap:.7rem;padding:1rem .8rem}
+svg{color:#ffdc69;flex:none;width:2.25rem;height:2.25rem;fill:none;stroke:currentColor;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}
+nav a{padding:.28rem 0}footer{border-top:1px solid var(--line);margin-top:2.1rem;display:flex;justify-content:space-between;padding:1.3rem 0 2rem}
+@media(max-width:850px){
+ .loot{grid-template-columns:1fr}.pad{grid-template-columns:repeat(2,1fr)}
+ .mast{background-size:auto,auto,auto 109%}
+}
+@media(max-width:610px){
+ .mast{background:linear-gradient(90deg,#0a0821,transparent 55%),url(assets/cover.jpg) 60% top / auto 100% no-repeat,#0a0821}
+ nav{width:94%}
+ .mast>div{padding:1.4rem 0}
+ .tag{font-size:.86rem}
+ h1{font-size:3rem;width:3.1em}
+ .play{font-size:1rem}
+ nav{justify-content:space-between;gap:.36rem;font-size:clamp(.78rem,3.31vw,1.06rem);padding:.8rem 0}
+ .switch b{display:none}
+ .switch button{padding:.25em .05em;font-size:1rem;flex:1}
+ .switch>div{gap:.32rem}
+ .pad>div{padding:.43rem .48rem;font-size:1.08rem}
+ .moves{grid-template-columns:1fr}
+ .heroMove{gap:.35rem .5rem}
+ .heroMove>strong{flex-basis:100%}
+ .keys{gap:.21em}
+ kbd{font-size:1.05rem}
+}
+@media(max-width:345px){nav{display:grid;grid-template-columns:repeat(3,auto);column-gap:1.05rem;text-align:center}nav a:nth-child(4){grid-column:span 2}}
+@media print{
+ :root{color-scheme:light;--panel:#fff;--paper:black;--aqua:#204060;--gold:#222;--line:#999}
+ body,.mast,kbd,.heroMove{background:white;color:#111}
+ body,article p{font-size:10pt}
+ article{padding:.5rem}
+ .switch,nav,footer,.play{display:none}
+ .mast>div{padding:.5rem 0}
+ h1{font-size:2rem;text-shadow:none}
+ h2{font-size:1.6rem;break-after:avoid}
+ .moves,.loot{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body id="top">
+<header class="mast"><div><span class="tag">Riftkin · 2.3</span><h1>Cheat sheet</h1><a class="play" href="index.html">Play Riftkin ↗</a></div></header>
+<nav aria-label="Topics"><a href="#controls">Controls</a><a href="#combos">Combos</a><a href="#thunderbreak">Thunderbreak</a><a href="#ultimates">Unicorn &amp; mech</a><a href="#loot">Loot</a></nav>
+<div class="switch" hidden><div role="group" aria-label="Show inputs for"><b>Show inputs</b><button aria-pressed="true">Keyboard</button><button aria-pressed="false">Mouse</button><button aria-pressed="false">Xbox</button><button aria-pressed="false">PS5</button></div></div>
+<main><section id="controls"><h2>Controls</h2><div class="pad"><div><span>Punch</span><span class="keys" data-keys="P"><kbd>J</kbd></span></div><div><span>Kick</span><span class="keys" data-keys="K"><kbd>K</kbd></span></div><div><span>Dodge</span><span class="keys" data-keys="D"><kbd>L</kbd></span></div><div><span>Power</span><span class="keys" data-keys="U"><kbd>U</kbd></span></div><div><span>Burst</span><span class="keys" data-keys="B"><kbd>H</kbd></span></div><div><span>Ultimate</span><span class="keys" data-keys="I"><kbd>I</kbd></span></div><div><span>Swap</span><span class="keys" data-keys="S"><kbd>O</kbd></span></div><div><span>Move</span><span class="keys" data-keys="M"><kbd>WASD</kbd></span></div></div><p id="note">Use WASD to move. Hold Punch or Kick for basic strikes.</p><details><summary>Shared keyboard · Player 2</summary><p>Move with the arrows. Punch with <b>comma</b>, kick with <b>period</b> and dodge with <b>slash</b>. Use <b>semicolon</b> for Portal, <b>]</b> for Freeze and <b>apostrophe</b> for the unicorn. The same actions work on the number pad with <b>1, 2, 3, 4, 7, 5</b>, respectively.</p></details></section><p class="">On the title screen or during a pause, open <strong>Field guide</strong>. Choose <strong>Combo dojo</strong> for moves, <strong>Powers &amp; relics</strong> for your collection or <strong>Enemy atlas</strong> for tactics. Pause with Esc, Menu on Xbox or Options on PS5.</p>
+<h2 id="combos">Combos</h2>
+<p class="">Tap strikes in order, less than <strong>0.87 seconds</strong> apart. For a launch, land the kick on a smaller enemy and choose your next move while airborne.</p>
+<div class="moves">
+<article><h3>Gale Step</h3><span class="keys" data-keys="PKP"><kbd>J</kbd> <i>→</i> <kbd>K</kbd> <i>→</i> <kbd>J</kbd></span><p>Dash through a line of enemies and stagger them.</p></article>
+<article><h3>Tidebreak</h3><span class="keys" data-keys="KKP"><kbd>K</kbd> <i>→</i> <kbd>K</kbd> <i>→</i> <kbd>J</kbd></span><p>Reflect shots, break shields and clear ice, coals or ink. Clearing a hazard adds a blast.</p></article>
+<article><h3>Aerial Slam</h3><span class="keys" data-keys="PPKK"><kbd>J</kbd> <i>→</i> <kbd>J</kbd> <i>→</i> <kbd>K</kbd> <i>→</i> <kbd>K</kbd></span><p>Launch, then kick again to slam down and clear nearby hazards.</p></article>
+<article><h3>Aerial Flurry</h3><span class="keys" data-keys="PPKP"><kbd>J</kbd> <i>→</i> <kbd>J</kbd> <i>→</i> <kbd>K</kbd> <i>→</i> <kbd>J</kbd></span><p>Launch, then punch for rapid midair hits.</p></article>
+<article><h3>Perfect Counter</h3><span class="keys" data-keys="DP"><kbd>L</kbd> <i>→</i> <kbd>J</kbd></span><p>Dodge as the gold diamond fills, then punch or kick. On Normal you have 0.88 seconds to strike back.</p></article>
+<article><h3>Portal Laser</h3><span class="keys" data-keys="USU"><kbd>U</kbd> <i>→</i> <kbd>O</kbd> <i>→</i> <kbd>U</kbd></span><p>Start as Yuki. Open a portal, swap and fire Preston’s laser through it within 9 seconds. In co-op, skip the swap.</p></article>
+</div>
+<p class=""><strong>Red warnings</strong> mean dodge. On Expert, kick when <strong>KICK</strong> appears to interrupt an elite before its second strike. For a moving boss mark, dodge when it locks.</p>
+<h2 id="thunderbreak">Thunderbreak</h2>
+<p class=""><strong>Clear the first fight</strong> to unlock both Bursts and Powers. When a crowd closes in, hit the same group with both siblings’ Bursts before the first marks fade. Either sibling can start.</p>
+<div class="heroMove"><div><strong>Solo · Thunderbreak</strong><br>Burst → Swap → Burst</div><span class="keys" data-keys="BSB"><kbd>H</kbd> <i>→</i> <kbd>O</kbd> <i>→</i> <kbd>H</kbd></span></div><p class=""><strong>Co-op</strong> · Each sibling presses Burst on the same crowd. On a shared keyboard, use <strong>H</strong> for Preston and <strong>]</strong> for Yuki. No swap needed. Thunderbreak can jump 13 times before bonuses, compared with 8 for a single Burst chain.</p>
+<div class="moves">
+<article><h3>Yuki · Flash Freeze</h3><span class="keys" data-keys="BK"><kbd>H</kbd> <i>→</i> <kbd>K</kbd></span><p>Freeze up to 14 targets, then kick one to start a shatter chain. Base cooldown 8 seconds.</p></article>
+<article><h3>Preston · Arc Coil</h3><span class="keys" data-keys="BP"><kbd>H</kbd> <i>→</i> <kbd>J</kbd></span><p>Electrify a group, then strike one marked target. The chain can spread through cover and tanks. Base cooldown 6.8 seconds.</p></article>
+<article><h3>Flux Reversal</h3><span class="keys" data-keys="USU"><kbd>U</kbd> <i>→</i> <kbd>O</kbd> <i>→</i> <kbd>U</kbd></span><p>Start as Preston. Hit a foe with an unlinked laser, then use Yuki’s portal within 9 metres of the mark. You have 5 seconds. The blast clears shots.</p></article>
+<article><h3>Rift Storm</h3><span class="keys" data-keys="USU"><kbd>U</kbd> <i>→</i> <kbd>O</kbd> <i>→</i> <kbd>U</kbd></span><p>After the third guardian’s armor, fill the team meter with karate and links. At 100%, use Portal Laser away from vault crystals for six chained strikes.</p></article>
+</div>
+<p class="">Portal recharges in <strong>4.1 seconds</strong> and Laser in <strong>2.65 seconds</strong> at base speed. Burst during a boss warning to make the boss vulnerable for 2.1 seconds. You still need to dodge.</p>
+<h2 id="ultimates">Unicorn and mech</h2>
+<p class="unlock"><strong>Defeat Overcurrent in Neon Monroe, world 2, and collect the Dynamo Mantle.</strong> Both siblings enter the next battle fully charged. Press Ultimate in an active fight with a full gold meter. Each form lasts up to <strong>11 seconds</strong>. Swapping ends the active form.</p>
+<p class="">Each sibling has a separate meter. Land hits to recharge. Your other sibling also gains charge in solo. Boss armor and Storm Battery refill both meters.</p>
+<div class="moves">
+<article><h3>Yuki · Starburst Rider</h3><span class="keys" data-keys="I"><kbd>I</kbd></span><p>Blast the crowd, clear incoming shots and heal each standing sibling by up to 18 HP. Steer to trample enemies. You can still dodge, open portals and freeze foes.</p></article>
+<article><h3>Preston · Mech</h3><span class="keys" data-keys="I"><kbd>I</kbd></span><p>Take half damage and strike in all directions. Smash through breakable cover and prime the cannon.</p></article>
+<article><h3>Horn charge</h3><span class="keys" data-keys="P"><kbd>J</kbd></span><p>While riding, aim down a line of foes and punch to charge. Cooldown 1.28 seconds.</p></article>
+<article><h3>Unicorn stomp</h3><span class="keys" data-keys="K"><kbd>K</kbd></span><p>Kick while riding to scatter nearby foes and clear projectiles. Cooldown 2.45 seconds.</p></article>
+<article><h3>Yuki’s ride combo</h3><span class="keys" data-keys="IBPK"><kbd>I</kbd> <i>→</i> <kbd>H</kbd> <i>→</i> <kbd>J</kbd> <i>→</i> <kbd>K</kbd></span><p>Summon, freeze the pack, then charge through and stomp after the charge.</p></article>
+<article><h3>Rail Driver</h3><span class="keys" data-keys="PPKU"><kbd>J</kbd> <i>→</i> <kbd>J</kbd> <i>→</i> <kbd>K</kbd> <i>→</i> <kbd>U</kbd></span><p>In the mech, punch twice and kick. Fire the laser within <strong>1.9 seconds</strong> for three piercing beams and delayed blasts. Wait 2.55 seconds before priming again.</p></article>
+</div>
+<p class="tip"><strong>Try this when surrounded</strong> · Start as Yuki. Freeze the crowd, switch to Preston and trigger Arc Coil for Thunderbreak. Suit up and use Rail Driver on the survivors.</p>
+<div class="heroMove"><strong>Yuki → Preston</strong><span class="keys" data-keys="BSB"><kbd>H</kbd> <i>→</i> <kbd>O</kbd> <i>→</i> <kbd>H</kbd></span> <span>then</span> <span class="keys" data-keys="I"><kbd>I</kbd></span> <span>then</span> <span class="keys" data-keys="PPKU"><kbd>J</kbd> <i>→</i> <kbd>J</kbd> <i>→</i> <kbd>K</kbd> <i>→</i> <kbd>U</kbd></span></div><h2 id="loot">Relics and treasure</h2>
+<p class="">The three new <strong>permanent artifacts</strong> stay with you between runs in the same browser. While any are missing, ordinary supplies have a <strong>1.5%</strong> chance to drop one, hidden caches have a <strong>25%</strong> chance and dog vaults <strong>guarantee</strong> a new one.</p>
+<div class="loot"><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M24 3 42 12 40 31 24 45 8 31 6 12Z"/><path d="M24 7 35 22 24 37 13 22Z M28 17 18 26M29 22 24 27M6 12 13 22 8 31M42 12 35 22 40 31"/></svg><div><h3>Echo Mirror</h3><p>Chains can jump to two extra targets.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M22 4 44 40H4Z"/><path d="M22 4 29 32 4 40M29 32 44 40M32 15 39 9M36 20 44 18M8 9V21M2 15H14"/></svg><div><h3>Dawn Prism</h3><p>Ice and lightning Bursts reach 1.25 metres farther.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M27 4Q1 23 35 41C17 49 1 34 5 19Q9 4 27 4Z"/><path d="M34 8 36 16 43 19 36 21 34 30 31 21 24 19 31 16ZM39 32H45M42 29V35"/></svg><div><h3>Winter Moon</h3><p>Freezes last 0.72 seconds longer.</p></div></article></div><p class=""><strong>Find a dog vault</strong> · Follow paw prints and break the cracked wall. Place Yuki’s portal beside an unlit diamond, then fire Preston’s laser through it within 9 seconds. Repeat at the second diamond and touch the chest. The five original vault relics have their own collection.</p>
+<p class=""><strong>Shared supplies</strong> · Smash crates and open the first seal chest in each realm. These rewards help the team during the current run.</p>
+<div class="loot"><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M24 3 42 10 40 26Q39 36 24 45Q9 36 8 26L6 10Z"/><path d="M24 9 36 14 34 26 24 37 14 26 12 14ZM24 14V29M17 21H31"/></svg><div><h3>Sunward</h3><p>Block the next hit for each sibling. Holds up to two blocks each.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M8 36Q6 6 42 5L38 17 30 21H36L31 29 21 31 25 34Q15 40 8 36Z"/><path d="M4 43 33 13M3 27 12 18M20 43 31 36"/></svg><div><h3>Swift Feather</h3><p>Powers and Bursts recharge 1.6× as fast for 16 seconds.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M6 24A18 18 0 1 1 42 24 18 18 0 1 1 6 24Z"/><path d="M24 10 27 21 38 24 27 27 24 38 21 27 10 24 21 21ZM4 32Q1 42 24 30T44 15"/></svg><div><h3>Comet Wheel</h3><p>Spinning attacks fire a homing disc. More wheels increase its damage.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M10 10H38V44H10ZM19 4H29V10H19Z"/><path d="M26 14 16 29H23L21 40 32 24H25Z"/></svg><div><h3>Storm Battery</h3><p>Fully charge both unlocked ultimates.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M5 29Q4 15 24 16 44 15 43 29Q42 40 24 42 4 40 5 29Z"/><path d="M24 15Q27 4 42 5Q38 16 24 15M24 22V36M17 29H31"/></svg><div><h3>Peach Mochi</h3><p>Heal each standing sibling by up to 28 HP.</p></div></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" fill-opacity=".24" d="M24 42Q5 38 3 21Q20 21 24 42ZM24 42Q44 38 45 21Q28 21 24 42ZM24 36Q12 25 24 5Q36 25 24 36Z"/><path d="M24 31V18M14 19 8 13M34 19 40 13"/></svg><div><h3>Jade Lotus</h3><p>Add 5 max HP per sibling, or 10 from a cache or vault.</p></div></article></div></main>
+<footer><a href="#top">↑ Back to top</a><a href="index.html">Play RIFTKIN 2.3 ↗</a></footer>
+<script>
+const layouts={"Keyboard": ["J", "K", "L", "U", "H", "I", "O", "WASD"], "Mouse": ["Right click", "Q", "Space", "E", "C", "R", "Shift", "Left click"], "Xbox": ["X", "Y", "A", "B", "LT", "RB", "LB", "Left stick / D-pad"], "PS5": ["Square", "Triangle", "Cross", "Circle", "L2", "R1", "L1", "Left stick / D-pad"]},buttons=document.querySelectorAll('.switch button')
+const notes={Keyboard:'Use WASD to move. Hold Punch or Kick for basic strikes.',Mouse:'Solo only. Click or hold the left button to move. Aim with the cursor. WASD cancels the path.',Xbox:'Press a controller button before assigning players. Menu pauses and View opens the map.',PS5:'Press a controller button before assigning players. Options pauses and Create opens the map.'}
+for(const button of buttons)button.addEventListener('click',()=>{
+ const device=button.textContent
+ for(const other of buttons)other.setAttribute('aria-pressed',String(other===button))
+ for(const row of document.querySelectorAll('[data-keys]')){
+  row.querySelectorAll('kbd').forEach((key,i)=>key.textContent=layouts[device]['PKDUBISM'.indexOf(row.dataset.keys[i])])
+ }
+ document.getElementById('note').textContent=notes[device]
+})
+document.querySelector('.switch').hidden=false
+</script>
+</body>
+</html>
+

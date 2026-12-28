@@ -1,6 +1,6 @@
 # RIFTKIN 2.3 · The Corgi Chase
 
-**[Play in your browser](https://bhaisley.github.io/riftkin/)** · [Download for offline play](https://github.com/bhaisley/riftkin/archive/refs/heads/main.zip)
+**[Play in your browser](https://bhaisley.github.io/riftkin/)** · **[Open the interactive cheat sheet](https://bhaisley.github.io/riftkin/cheat-sheet.html)** · [Download for offline play](https://github.com/bhaisley/riftkin/archive/refs/heads/main.zip)
 
 A tennis ball freezes in midair during Preston and Yuki’s backyard karate practice in Monroe, Washington. When the Rift Collector takes their corgis, the siblings follow blue-collared Shuki and red-collared Taco across six worlds. Begin with punches and kicks, earn portal magic and laser tech, and bring both dogs home.
 
@@ -25,22 +25,92 @@ For solo mouse play, left-click to move, right-click to punch, Q to kick, Space 
 
 **Esc** pauses. **G** opens the map. **Enter** advances story panels and **Tab** skips the comic or training. **F** toggles fullscreen and **M** mutes audio. Settings has separate music, effects, ambience and voice levels.
 
-## New in 2.3 · Thunderbreak
+## 2.3 cheat sheet
 
-- **Freeze and shatter.** Clear the first fight to earn Yuki’s Flash Freeze and Preston’s Arc Coil. Strike a marked enemy to start a chain. Overlap the siblings’ bursts for Thunderbreak. In solo, try **H → O → H** or **C → Shift → C**. On a controller, use Burst, switch siblings, then Burst again.
-- **Two ultimates.** Defeat Overcurrent in Neon Monroe and collect the Dynamo Mantle. Both siblings start the next battle fully charged. Preston pilots a mech. Yuki’s Starburst summons a unicorn. Steer, punch to charge and kick to stomp. Each ultimate lasts 11 seconds and has its own meter. Switching siblings ends the active ride.
-- **Shared loot.** Break crates and open the first seal chest in each realm for supplies such as shields and faster skill recovery. Visit dog vaults to earn permanent artifacts alongside the five vault relics.
-- **Expert timing.** Kick when prompted to interrupt an elite. Dodge when a guardian’s moving mark locks in place. On any difficulty, dodge as the gold diamond fills, then strike to counter.
+[Combos](#combos) · [Thunderbreak](#thunderbreak) · [Unicorn and mech](#unicorn-and-mech) · [Relics and treasure](#relics-and-treasure)
 
-## Explore and fight
+On the title screen or during a pause, open **Field guide**. Choose **Combo dojo** for moves, **Powers & relics** for your collection or **Enemy atlas** for tactics. Pause with Esc, Menu on Xbox or Options on PS5.
 
-Fog of war lifts from the map as you travel. Follow the snowflake in Cedarfall to **Snowbell Shrine**, where skating sprites leave trails of ice. The Field guide includes an enemy atlas and a combo dojo.
+### Combos
 
-- **Gale Step** (punch, kick, punch) dashes through a line of enemies.
-- **Tidebreak** (kick, kick, punch) deflects shots, breaks shields and clears hazards such as ice or burning coals.
-- **Rail Driver** unlocks with Preston’s mech. While suited up, punch, punch, kick, then fire the laser to launch three piercing beams.
+Tap strikes in order, less than **0.87 seconds** apart. For a launch, land the kick on a smaller enemy and choose your next move while airborne.
+
+| Move | Inputs | Keyboard | Effect |
+| --- | --- | --- | --- |
+| **Gale Step** | Punch → Kick → Punch | J → K → J | Dash through a line of enemies and stagger them. |
+| **Tidebreak** | Kick → Kick → Punch | K → K → J | Reflect shots, break shields and clear ice, coals or ink. Clearing a hazard adds a blast. |
+| **Aerial Slam** | Punch → Punch → Kick → Kick | J → J → K → K | Launch, then kick again to slam down and clear nearby hazards. |
+| **Aerial Flurry** | Punch → Punch → Kick → Punch | J → J → K → J | Launch, then punch for rapid midair hits. |
+| **Perfect Counter** | Dodge → Punch | L → J | Dodge as the gold diamond fills, then punch or kick. On Normal you have 0.88 seconds to strike back. |
+| **Portal Laser** | Power → Swap → Power | U → O → U | Start as Yuki. Open a portal, swap and fire Preston’s laser through it within 9 seconds. In co-op, skip the swap. |
+
+**Red warnings** mean dodge. On Expert, kick when **KICK** appears to interrupt an elite before its second strike. For a moving boss mark, dodge when it locks.
+
+### Thunderbreak
+
+**Clear the first fight** to unlock both Bursts and Powers. When a crowd closes in, hit the same group with both siblings’ Bursts before the first marks fade. Either sibling can start.
+
+| Solo sequence | Keyboard | Mouse + keys | Xbox | PS5 |
+| --- | --- | --- | --- | --- |
+| Thunderbreak | H → O → H | C → Shift → C | LT → LB → LT | L2 → L1 → L2 |
+| Portal Laser / Flux Reversal | U → O → U | E → Shift → E | B → LB → B | Circle → L1 → Circle |
+
+**Co-op** · Each sibling presses Burst on the same crowd. On a shared keyboard, use **H** for Preston and **]** for Yuki. No swap needed. Thunderbreak can jump 13 times before bonuses, compared with 8 for a single Burst chain.
+
+| Move | Inputs | Keyboard | Effect |
+| --- | --- | --- | --- |
+| **Yuki · Flash Freeze** | Burst → Kick | H → K | Freeze up to 14 targets, then kick one to start a shatter chain. Base cooldown 8 seconds. |
+| **Preston · Arc Coil** | Burst → Punch | H → J | Electrify a group, then strike one marked target. The chain can spread through cover and tanks. Base cooldown 6.8 seconds. |
+| **Flux Reversal** | Power → Swap → Power | U → O → U | Start as Preston. Hit a foe with an unlinked laser, then use Yuki’s portal within 9 metres of the mark. You have 5 seconds. The blast clears shots. |
+| **Rift Storm** | Power → Swap → Power | U → O → U | After the third guardian’s armor, fill the team meter with karate and links. At 100%, use Portal Laser away from vault crystals for six chained strikes. |
+
+Portal recharges in **4.1 seconds** and Laser in **2.65 seconds** at base speed. Burst during a boss warning to make the boss vulnerable for 2.1 seconds. You still need to dodge.
+
+### Unicorn and mech
+
+**Defeat Overcurrent in Neon Monroe, world 2, and collect the Dynamo Mantle.** Both siblings enter the next battle fully charged. Press Ultimate in an active fight with a full gold meter. Each form lasts up to **11 seconds**. Swapping ends the active form.
+
+Each sibling has a separate meter. Land hits to recharge. Your other sibling also gains charge in solo. Boss armor and Storm Battery refill both meters.
+
+| Move | Inputs | Keyboard | Effect |
+| --- | --- | --- | --- |
+| **Yuki · Starburst Rider** | Ultimate | I | Blast the crowd, clear incoming shots and heal each standing sibling by up to 18 HP. Steer to trample enemies. You can still dodge, open portals and freeze foes. |
+| **Preston · Mech** | Ultimate | I | Take half damage and strike in all directions. Smash through breakable cover and prime the cannon. |
+| **Horn charge** | Punch | J | While riding, aim down a line of foes and punch to charge. Cooldown 1.28 seconds. |
+| **Unicorn stomp** | Kick | K | Kick while riding to scatter nearby foes and clear projectiles. Cooldown 2.45 seconds. |
+| **Yuki’s ride combo** | Ultimate → Burst → Punch → Kick | I → H → J → K | Summon, freeze the pack, then charge through and stomp after the charge. |
+| **Rail Driver** | Punch → Punch → Kick → Power | J → J → K → U | In the mech, punch twice and kick. Fire the laser within **1.9 seconds** for three piercing beams and delayed blasts. Wait 2.55 seconds before priming again. |
+
+| Solo sequence | Keyboard | Mouse + keys | Xbox | PS5 |
+| --- | --- | --- | --- | --- |
+| Activate either ultimate | I | R | RB | R1 |
+| Yuki’s ride combo | I → H → J → K | R → C → Right click → Q | RB → LT → X → Y | R1 → L2 → Square → Triangle |
+| Rail Driver in mech | J → J → K → U | Right click → Right click → Q → E | X → X → Y → B | Square → Square → Triangle → Circle |
+
+**Try this when surrounded** · Start as Yuki. Freeze the crowd, switch to Preston and trigger Arc Coil for Thunderbreak. Suit up and use Rail Driver on the survivors.
+
+### Relics and treasure
+
+The three new **permanent artifacts** stay with you between runs in the same browser. While any are missing, ordinary supplies have a **1.5%** chance to drop one, hidden caches have a **25%** chance and dog vaults **guarantee** a new one.
+
+- **Echo Mirror** — Chains can jump to two extra targets.
+- **Dawn Prism** — Ice and lightning Bursts reach 1.25 metres farther.
+- **Winter Moon** — Freezes last 0.72 seconds longer.
+
+**Find a dog vault** · Follow paw prints and break the cracked wall. Place Yuki’s portal beside an unlit diamond, then fire Preston’s laser through it within 9 seconds. Repeat at the second diamond and touch the chest. The five original vault relics have their own collection.
+
+**Shared supplies** · Smash crates and open the first seal chest in each realm. These rewards help the team during the current run.
+
+- **Sunward** — Block the next hit for each sibling. Holds up to two blocks each.
+- **Swift Feather** — Powers and Bursts recharge 1.6× as fast for 16 seconds.
+- **Comet Wheel** — Spinning attacks fire a homing disc. More wheels increase its damage.
+- **Storm Battery** — Fully charge both unlocked ultimates.
+- **Peach Mochi** — Heal each standing sibling by up to 28 HP.
+- **Jade Lotus** — Add 5 max HP per sibling, or 10 from a cache or vault.
 
 ## The chase
+
+Fog of war lifts from the map as you travel. Follow the snowflake in Cedarfall to **Snowbell Shrine**, where skating sprites leave trails of ice.
 
 Follow the trails to recover two seals in each world. Defeat the guardian to open the world rift. Search for paw prints and hidden vaults along the way. Once the siblings earn their powers, Yuki can open a portal beside a crystal and Preston can fire his laser through it. In solo, the portal stays open while you switch.
 

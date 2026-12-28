@@ -161,3 +161,27 @@ body[data-active=true] aside button{background:#070422be;padding:.36rem}
 .panel:has(table):has(.option:nth-child(4)) :is(td,th){padding:.17rem .65rem}
 .panel:has(table):has(.option:nth-child(4)) .options{gap:.48rem;margin-top:.62rem}
 .panel:has(table):has(.option:nth-child(4)) p{margin:.44rem 0}
+
+.actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.12rem .23rem;font-size:clamp(10px,.72rem,16px);letter-spacing:.02em;padding:.22rem .15rem .22rem .5rem;border-bottom:1px solid var(--c);border-radius:0 0 .43rem .43rem;background:linear-gradient(110deg,#100c28f5,#071732e0)}
+.f1 .actions{justify-content:flex-end;padding-inline:.15rem .5rem}
+.clock{white-space:nowrap;display:flex;align-items:center;gap:.12rem;color:#faffff;line-height:1.23;padding:.06rem .15rem}
+.actions kbd{background:var(--c);color:#0d1028;min-width:1.1rem;padding:.07rem .18rem;border-radius:.19rem;text-align:center;font-size:.95em}
+.spent{color:#c3c3dc}.spent kbd{background:#49475e;color:#ddd9f8}.clock.active{color:#ffe480}
+.prize{position:absolute;left:1.17rem;bottom:8.82rem;max-width:clamp(11rem,18vw,14rem);padding:.58rem .82rem;display:flex;gap:.68rem;align-items:center;line-height:1.17;color:white;font-size:.88rem;background:linear-gradient(112deg,#101028fc,#141432e6);border-left:4px solid var(--prize);border-radius:.34rem;box-shadow:0 .2rem .6rem #09041e69}
+.prize b{display:block;font:1.45rem Title;letter-spacing:.04em;margin-bottom:.12rem;color:var(--prize)}
+.prize span{color:var(--prize);width:2.4rem;height:2.4rem;flex-shrink:0}
+
+
+.lootColumns{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin:.95rem 0}
+.lootColumns table{margin:.34rem 0}
+.lootColumns table td{padding:.26rem .44rem;line-height:1.12}
+.artifact{display:flex;align-items:center;gap:.7rem;padding:.6rem .76rem;border:1px solid #7466a3;background:linear-gradient(110deg,#263574bb,#10113399);margin:.33rem 0;line-height:1.16}
+.artifact span{flex:none;width:2.24rem;height:2.24rem;color:var(--gold)}
+.lootColumns .artifact{font-size:.93rem;padding:.43rem .52rem}
+.lootColumns .artifact span{width:1.55rem;height:1.55rem}
+.panel:has(.lootColumns){padding:1rem 1.6rem}
+.panel:has(.lootColumns) h2{font-size:2.6rem;margin:.13rem 0 .42rem}
+.panel:has(.lootColumns) p{margin:.46rem 0}
+.panel:has(.lootColumns) .options{margin-top:.6rem}
+@media(max-width:850px){.prize{bottom:7.45rem;padding:.37rem .48rem;gap:.3rem;font-size:.79rem;max-width:10rem}.prize span{width:1.75rem;height:1.75rem}.prize b{font-size:1.11rem}}
+

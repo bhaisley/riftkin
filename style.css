@@ -185,3 +185,20 @@ body[data-active=true] aside button{background:#070422be;padding:.36rem}
 .panel:has(.lootColumns) .options{margin-top:.6rem}
 @media(max-width:850px){.prize{bottom:7.45rem;padding:.37rem .48rem;gap:.3rem;font-size:.79rem;max-width:10rem}.prize span{width:1.75rem;height:1.75rem}.prize b{font-size:1.11rem}}
 
+/* 2.4: combo ranks, Rift Rush score, denser menus */
+.chain2{color:var(--rank,var(--gold))}
+.chain2 b{display:block;font:1.72rem/1 Title;letter-spacing:.05em;text-transform:uppercase;margin:.1em 0 .22em}
+.chain2 b em{font:1.05rem Type;color:#fff6d8;margin-left:.45em;-webkit-text-stroke:.16em #16102b;paint-order:stroke}
+.chain2 div{background:var(--rank,#ffde43)}
+.compass .score{display:inline-block;font:1.34rem Title;letter-spacing:.07em;color:#ffe057;-webkit-text-stroke:.14em #0d0a24;paint-order:stroke}
+.rushScore{display:flex;align-items:baseline;gap:.9rem;margin:.2rem 0 .7rem}
+.rushScore b{font:400 4.1rem/1 Title;color:var(--gold);text-shadow:.05em .07em #cb2362}
+.rushScore span{font-size:1.15rem;color:#a3fff4;text-transform:uppercase;letter-spacing:.05em}
+.cover .options{gap:.48rem}
+.logo b{white-space:nowrap}
+.panel:has(.option:nth-child(9)) .option{padding:.24rem 1rem;min-height:2.12rem}
+.panel:has(.option:nth-child(6)):not(:has(table)) .options{gap:.42rem;margin-top:.6rem}
+.panel:has(.option:nth-child(6)):not(:has(table)) .option{min-height:2.3rem;padding-block:.3rem}
+.panel:has(.option:nth-child(6)):not(:has(table)) h2{margin:.2rem 0 .6rem}
+.panel:has(tr:nth-child(10)) :is(td,th){padding-block:.19rem}
+.panel:has(tr:nth-child(10)) .options{margin-top:.6rem}

@@ -1,4 +1,4 @@
-# RIFTKIN 2.3 · The Corgi Chase
+# RIFTKIN 2.4 · The Corgi Chase
 
 **[Play in your browser](https://bhaisley.github.io/riftkin/)** · **[Open the interactive cheat sheet](https://bhaisley.github.io/riftkin/cheat-sheet.html)** · [Download for offline play](https://github.com/bhaisley/riftkin/archive/refs/heads/main.zip)
 
@@ -8,7 +8,7 @@ A tennis ball freezes in midair during Preston and Yuki’s backyard karate prac
 
 ## Play
 
-Select Easy, Normal or Expert in setup. Choose **Solo run** to switch between siblings or **Local co-op** to share one screen. Desktop Chrome with WebGL 2 is the tested browser. For offline play, extract the ZIP and open `index.html` with the assets folder beside it.
+Select Easy, Normal or Expert in setup. Choose **Solo run** to switch between siblings, **Local co-op** to share one screen or **Rift Rush** for endless waves. Desktop Chrome with WebGL 2 is the tested browser. For offline play, extract the ZIP and open `index.html` with the assets folder beside it.
 
 | Action | Keyboard 1 | Keyboard 2 | Xbox / DualSense |
 | --- | --- | --- | --- |
@@ -25,7 +25,16 @@ For solo mouse play, left-click to move, right-click to punch, Q to kick, Space 
 
 **Esc** pauses. **G** opens the map. **Enter** advances story panels and **Tab** skips the comic or training. **F** toggles fullscreen and **M** mutes audio. Settings has separate music, effects, ambience and voice levels.
 
-## 2.3 cheat sheet
+## New in 2.4
+
+- **Rift Rush** — An endless mode for one or two players. Clear three waves, beat the guardian and jump to the next world. Your best score is saved in the browser.
+- **Slow-motion dodges** — Dodge through a hit at the last moment for a **Close Call**: the world slows for half a second and your ultimate gains 8%. A perfect dodge slows it for 1.6 seconds.
+- **Comet Kick** — Dodge → Kick (L → K) dives through a line of foes.
+- **Combo ranks** — Spark (8 hits), Blaze (20), Storm (40), Nova (70) and Riftborn (110) add 5% to 28% damage. Getting hit drops you one rank instead of ending the combo.
+- **Champions** — Swift, Warded and Volatile foes join later waves and always drop supplies.
+- **New lighting** — Bloom, colour grading for each world, light shafts, drifting particles and sharper shadows. **Settings → Graphics** offers Auto, High, Balanced and Fast. Auto lowers the quality if the game runs slowly.
+
+## 2.4 cheat sheet
 
 [Combos](#combos) · [Thunderbreak](#thunderbreak) · [Unicorn and mech](#unicorn-and-mech) · [Relics and treasure](#relics-and-treasure)
 
